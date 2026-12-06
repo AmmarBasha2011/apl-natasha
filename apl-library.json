@@ -1,0 +1,20 @@
+{
+  "name": "natasha",
+  "package": "natasha",
+  "version": "1.0.0",
+  "title": "مكتبة natasha — مكتبة natasha للغة APL للغة APL",
+  "description": "مكتبة natasha للغة APL. كلمات عربية للغة APL تلف حزمة natasha.",
+  "entry": "natasha_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "natasha"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "natasha"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-natasha"
+}
