@@ -3,7 +3,7 @@
  "package": "natasha",
  "version": "1.0.0",
  "title": "مكتبة natasha للغة APL",
- "description": "مكتبة natasha للغة APL. كلمات عربية للغة APL تلف حزمة natasha.",
+ "description": "استخراج الكيانات المسمّاة من النص الروسي بأسماء عربية: القواعد والمستخرجات والقواميس.",
  "entry": "natasha_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
